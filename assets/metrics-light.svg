@@ -29,31 +29,31 @@
     </style>
 <rect x="0.5" y="0.5" width="839" height="761" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="28.0" y="46.0" class="title">Amogh<tspan class="handle" dx="10">@Amxgh</tspan></text>
-<text x="25.0" y="132.0" class="hero">4,052</text>
+<text x="25.0" y="132.0" class="hero">4,277</text>
 <text x="28.0" y="158.0" class="lead">commits since 2021</text>
-<g transform="rotate(-4.33 201.0 100)"><text x="201.0" y="100.0" class="hand">headphones on.</text><text x="209.0" y="122.0" class="hand">music off. locked in.</text></g>
-<path d="M217.0,131.0 Q195.5,147.9 168.4,152.0 M174.6,147.7 L168.4,152.0 L175.5,154.4" class="ink"/>
-<text x="28.0" y="194.0" class="body"><tspan class="mono add">+212K</tspan><tspan class="mono del" dx="8">−59.7K</tspan><tspan dx="8">lines</tspan></text>
-<text x="28.0" y="216.0" class="body"><tspan class="em">1,888</tspan> so far in 2026</text>
-<text x="28.0" y="238.0" class="body"><tspan class="em">392</tspan> days with a commit, 14 in a row at best</text>
+<g transform="rotate(-3.65 201.0 100)"><text x="201.0" y="100.0" class="hand">a few of them</text><text x="209.0" y="122.0" class="hand">were on purpose</text></g>
+<path d="M217.0,131.0 Q197.7,153.1 168.4,152.0 M175.3,149.0 L168.4,152.0 L175.0,155.5" class="ink"/>
+<text x="28.0" y="194.0" class="body"><tspan class="mono add">+223K</tspan><tspan class="mono del" dx="8">−63.3K</tspan><tspan dx="8">lines</tspan></text>
+<text x="28.0" y="216.0" class="body"><tspan class="em">2,113</tspan> so far in 2026</text>
+<text x="28.0" y="238.0" class="body"><tspan class="em">393</tspan> days with a commit, 14 in a row at best</text>
 <text x="408.0" y="84.0" class="h">december so far</text>
-<text x="408.0" y="120.0" class="big">461<tspan class="body" dx="8">commits on 8 of 14 days</tspan></text>
+<text x="408.0" y="120.0" class="big">686<tspan class="body" dx="8">commits on 9 of 15 days</tspan></text>
 <path d="M410.00,194.00V193.00A2.00,2.00 0 0 1 412.00,191.00H417.03A2.00,2.00 0 0 1 419.03,193.00V194.00Z" class="bar"/>
-<path d="M423.03,194.00V160.48A2.00,2.00 0 0 1 425.03,158.48H430.06A2.00,2.00 0 0 1 432.06,160.48V194.00Z" class="bar"/>
+<path d="M423.03,194.00V165.75A2.00,2.00 0 0 1 425.03,163.75H430.06A2.00,2.00 0 0 1 432.06,165.75V194.00Z" class="bar"/>
 <path d="M436.06,194.00V193.00A2.00,2.00 0 0 1 438.06,191.00H443.10A2.00,2.00 0 0 1 445.10,193.00V194.00Z" class="bar"/>
 <rect x="449.1" y="192" width="9.0" height="2" class="tick"/>
 <rect x="462.1" y="192" width="9.0" height="2" class="tick"/>
 <rect x="475.2" y="192" width="9.0" height="2" class="tick"/>
 <rect x="488.2" y="192" width="9.0" height="2" class="tick"/>
 <rect x="501.2" y="192" width="9.0" height="2" class="tick"/>
-<path d="M514.26,194.00V186.25A2.00,2.00 0 0 1 516.26,184.25H521.29A2.00,2.00 0 0 1 523.29,186.25V194.00Z" class="bar"/>
+<path d="M514.26,194.00V187.70A2.00,2.00 0 0 1 516.26,185.70H521.29A2.00,2.00 0 0 1 523.29,187.70V194.00Z" class="bar"/>
 <path d="M527.29,194.00V193.00A2.00,2.00 0 0 1 529.29,191.00H534.32A2.00,2.00 0 0 1 536.32,193.00V194.00Z" class="bar"/>
 <path d="M540.32,194.00V193.00A2.00,2.00 0 0 1 542.32,191.00H547.35A2.00,2.00 0 0 1 549.35,193.00V194.00Z" class="bar"/>
-<path d="M553.35,194.00V189.04A2.00,2.00 0 0 1 555.35,187.04H560.39A2.00,2.00 0 0 1 562.39,189.04V194.00Z" class="bar"/>
+<path d="M553.35,194.00V190.07A2.00,2.00 0 0 1 555.35,188.07H560.39A2.00,2.00 0 0 1 562.39,190.07V194.00Z" class="bar"/>
 <rect x="566.4" y="192" width="9.0" height="2" class="tick"/>
 <path d="M579.42,194.00V144.00A2.00,2.00 0 0 1 581.42,142.00H586.45A2.00,2.00 0 0 1 588.45,144.00V194.00Z" class="bar-hi"/>
-<text x="583.9" y="136.0" class="axis hi" text-anchor="middle">224</text>
-<circle cx="597.0" cy="192.5" r="1.5" class="tick"/>
+<text x="583.9" y="136.0" class="axis hi" text-anchor="middle">263</text>
+<path d="M592.45,194.00V159.22A2.00,2.00 0 0 1 594.45,157.22H599.48A2.00,2.00 0 0 1 601.48,159.22V194.00Z" class="bar"/>
 <circle cx="610.0" cy="192.5" r="1.5" class="tick"/>
 <circle cx="623.0" cy="192.5" r="1.5" class="tick"/>
 <circle cx="636.1" cy="192.5" r="1.5" class="tick"/>
@@ -70,32 +70,32 @@
 <circle cx="779.4" cy="192.5" r="1.5" class="tick"/>
 <circle cx="792.5" cy="192.5" r="1.5" class="tick"/>
 <circle cx="805.5" cy="192.5" r="1.5" class="tick"/>
-<text x="610.5" y="157.0" class="hand">today. it&#x27;s not over.</text>
-<path d="M606.5,151.0 Q600.9,144.6 592.5,146.0 M598.0,142.2 L592.5,146.0 L598.6,148.6" class="ink"/>
+<text x="610.5" y="157.0" class="hand">the 14th. good times.</text>
+<path d="M606.5,151.0 Q600.2,146.4 592.5,146.0 M598.6,143.3 L592.5,146.0 L598.2,149.4" class="ink"/>
 <text x="410.0" y="210.0" class="axis">1</text>
 <text x="810.0" y="210.0" class="axis" text-anchor="end">31</text>
-<text x="583.9" y="210.0" class="axis hi" text-anchor="middle">today</text>
-<text x="408.0" y="236.0" class="body"><tspan class="mono add">+29.4K</tspan><tspan class="mono del" dx="8">−2,255</tspan><tspan dx="8">lines this month</tspan></text>
-<g transform="rotate(-2.20 412.0 264.0)"><text x="412.0" y="264.0" class="hand">November had 653. catching up.</text></g>
-<path d="M28.0,291.9 C44.7,291.9 95.9,291.8 128.3,291.9 C160.7,291.9 190.1,292.2 222.5,292.2 C254.8,292.1 289.2,291.5 322.5,291.4 C355.9,291.3 391.0,291.5 422.6,291.7 C454.2,291.8 478.8,292.2 511.9,292.2 C545.1,292.1 587.2,291.2 621.4,291.3 C655.6,291.4 685.4,292.9 717.1,292.9 C748.9,292.9 796.2,291.6 812.0,291.3" class="pencil"/>
-<text x="28.0" y="342.0" class="body"><tspan class="em">162</tspan> pull requests opened, <tspan class="em">159</tspan> merged<tspan class="hand" dx="10">3 got away</tspan></text>
-<text x="28.0" y="366.0" class="body"><tspan class="em">224</tspan> commits in a single day (14 Dec 2026)<tspan class="hand" dx="10">never again. (lie)</tspan></text>
+<text x="597.0" y="210.0" class="axis hi" text-anchor="middle">today</text>
+<text x="408.0" y="236.0" class="body"><tspan class="mono add">+41K</tspan><tspan class="mono del" dx="8">−5,776</tspan><tspan dx="8">lines this month</tspan></text>
+<g transform="rotate(-0.51 412.0 264.0)"><text x="412.0" y="264.0" class="hand">my biggest month ever. it&#x27;s the 15th.</text></g>
+<path d="M28.0,292.1 C45.6,291.9 102.0,291.0 133.7,291.0 C165.4,291.0 186.8,292.0 218.0,292.1 C249.2,292.2 286.6,291.6 320.8,291.5 C355.1,291.5 389.6,291.7 423.4,291.8 C457.3,291.9 492.6,292.0 523.7,292.1 C554.9,292.1 577.8,292.2 610.2,292.3 C642.6,292.4 684.5,292.7 718.2,292.7 C751.8,292.7 796.4,292.3 812.0,292.2" class="pencil"/>
+<text x="28.0" y="342.0" class="body"><tspan class="em">166</tspan> pull requests opened, <tspan class="em">163</tspan> merged<tspan class="hand" dx="10">3 still out there somewhere</tspan></text>
+<text x="28.0" y="366.0" class="body"><tspan class="em">263</tspan> commits in a single day (14 Dec 2026)<tspan class="hand" dx="10">then one cold heineken.</tspan></text>
 <text x="548.0" y="328.0" class="h">when I commit</text>
-<path d="M549.50,376.00V364.12A2.00,2.00 0 0 1 551.50,362.12H555.50A2.00,2.00 0 0 1 557.50,364.12V376.00Z" class="bar"/>
-<path d="M560.50,376.00V356.79A2.00,2.00 0 0 1 562.50,354.79H566.50A2.00,2.00 0 0 1 568.50,356.79V376.00Z" class="bar"/>
-<path d="M571.50,376.00V352.01A2.00,2.00 0 0 1 573.50,350.01H577.50A2.00,2.00 0 0 1 579.50,352.01V376.00Z" class="bar"/>
+<path d="M549.50,376.00V361.00A2.00,2.00 0 0 1 551.50,359.00H555.50A2.00,2.00 0 0 1 557.50,361.00V376.00Z" class="bar"/>
+<path d="M560.50,376.00V355.13A2.00,2.00 0 0 1 562.50,353.13H566.50A2.00,2.00 0 0 1 568.50,355.13V376.00Z" class="bar"/>
+<path d="M571.50,376.00V350.93A2.00,2.00 0 0 1 573.50,348.93H577.50A2.00,2.00 0 0 1 579.50,350.93V376.00Z" class="bar"/>
 <path d="M582.50,376.00V354.64A2.00,2.00 0 0 1 584.50,352.64H588.50A2.00,2.00 0 0 1 590.50,354.64V376.00Z" class="bar"/>
-<path d="M593.50,376.00V361.97A2.00,2.00 0 0 1 595.50,359.97H599.50A2.00,2.00 0 0 1 601.50,361.97V376.00Z" class="bar"/>
-<path d="M604.50,376.00V374.38A2.00,2.00 0 0 1 606.50,372.38H610.50A2.00,2.00 0 0 1 612.50,374.38V376.00Z" class="bar"/>
-<path d="M615.50,376.00V364.51A2.00,2.00 0 0 1 617.50,362.51H621.50A2.00,2.00 0 0 1 623.50,364.51V376.00Z" class="bar"/>
+<path d="M593.50,376.00V358.36A2.00,2.00 0 0 1 595.50,356.36H599.50A2.00,2.00 0 0 1 601.50,358.36V376.00Z" class="bar"/>
+<path d="M604.50,376.00V371.06A2.00,2.00 0 0 1 606.50,369.06H610.50A2.00,2.00 0 0 1 612.50,371.06V376.00Z" class="bar"/>
+<path d="M615.50,376.00V361.39A2.00,2.00 0 0 1 617.50,359.39H621.50A2.00,2.00 0 0 1 623.50,361.39V376.00Z" class="bar"/>
 <path d="M626.50,376.00V371.75A2.00,2.00 0 0 1 628.50,369.75H632.50A2.00,2.00 0 0 1 634.50,371.75V376.00Z" class="bar"/>
-<path d="M637.50,376.00V375.00A2.00,2.00 0 0 1 639.50,373.00H643.50A2.00,2.00 0 0 1 645.50,375.00V376.00Z" class="bar"/>
+<path d="M637.50,376.00V373.99A2.00,2.00 0 0 1 639.50,371.99H643.50A2.00,2.00 0 0 1 645.50,373.99V376.00Z" class="bar"/>
 <path d="M648.50,376.00V349.95A2.00,2.00 0 0 1 650.50,347.95H654.50A2.00,2.00 0 0 1 656.50,349.95V376.00Z" class="bar"/>
 <path d="M659.50,376.00V372.63A2.00,2.00 0 0 1 661.50,370.63H665.50A2.00,2.00 0 0 1 667.50,372.63V376.00Z" class="bar"/>
 <path d="M670.50,376.00V371.16A2.00,2.00 0 0 1 672.50,369.16H676.50A2.00,2.00 0 0 1 678.50,371.16V376.00Z" class="bar"/>
 <path d="M681.50,376.00V371.26A2.00,2.00 0 0 1 683.50,369.26H687.50A2.00,2.00 0 0 1 689.50,371.26V376.00Z" class="bar"/>
 <path d="M692.50,376.00V367.64A2.00,2.00 0 0 1 694.50,365.64H698.50A2.00,2.00 0 0 1 700.50,367.64V376.00Z" class="bar"/>
-<path d="M703.50,376.00V365.20A2.00,2.00 0 0 1 705.50,363.20H709.50A2.00,2.00 0 0 1 711.50,365.20V376.00Z" class="bar"/>
+<path d="M703.50,376.00V364.03A2.00,2.00 0 0 1 705.50,362.03H709.50A2.00,2.00 0 0 1 711.50,364.03V376.00Z" class="bar"/>
 <path d="M714.50,376.00V364.51A2.00,2.00 0 0 1 716.50,362.51H720.50A2.00,2.00 0 0 1 722.50,364.51V376.00Z" class="bar"/>
 <path d="M725.50,376.00V367.06A2.00,2.00 0 0 1 727.50,365.06H731.50A2.00,2.00 0 0 1 733.50,367.06V376.00Z" class="bar"/>
 <path d="M736.50,376.00V355.62A2.00,2.00 0 0 1 738.50,353.62H742.50A2.00,2.00 0 0 1 744.50,355.62V376.00Z" class="bar"/>
@@ -104,74 +104,74 @@
 <path d="M769.50,376.00V351.03A2.00,2.00 0 0 1 771.50,349.03H775.50A2.00,2.00 0 0 1 777.50,351.03V376.00Z" class="bar"/>
 <path d="M780.50,376.00V348.00A2.00,2.00 0 0 1 782.50,346.00H786.50A2.00,2.00 0 0 1 788.50,348.00V376.00Z" class="bar-hi"/>
 <path d="M791.50,376.00V356.70A2.00,2.00 0 0 1 793.50,354.70H797.50A2.00,2.00 0 0 1 799.50,356.70V376.00Z" class="bar"/>
-<path d="M802.50,376.00V357.09A2.00,2.00 0 0 1 804.50,355.09H808.50A2.00,2.00 0 0 1 810.50,357.09V376.00Z" class="bar"/>
-<path d="M781.2,341.0 C781.6,341.0 783.1,340.9 784.0,341.1 C785.0,341.4 786.1,341.6 787.0,342.5 C788.0,343.4 788.8,345.1 789.6,346.4 C790.5,347.8 791.4,348.9 792.1,350.5 C792.8,352.0 793.3,353.9 793.9,355.7 C794.4,357.5 795.0,359.4 795.2,361.3 C795.5,363.3 795.4,365.3 795.2,367.1 C795.1,368.9 794.8,370.6 794.5,372.3 C794.1,373.9 793.7,375.5 793.1,376.7 C792.5,378.0 791.7,378.9 790.9,379.8 C790.2,380.7 789.3,381.7 788.4,382.1 C787.5,382.4 786.4,382.0 785.3,381.7 C784.3,381.5 783.2,381.2 782.2,380.4 C781.2,379.7 780.3,378.4 779.3,377.1 C778.4,375.8 777.5,374.4 776.7,372.8 C775.9,371.2 775.2,369.4 774.6,367.5 C774.0,365.6 773.6,363.4 773.4,361.4 C773.2,359.4 773.4,357.4 773.5,355.5 C773.6,353.5 773.5,351.4 773.8,349.7 C774.2,348.0 774.8,346.7 775.4,345.2 C775.9,343.7 776.4,341.8 777.2,340.9 C778.0,339.9 779.1,339.9 780.2,339.6 C781.2,339.4 782.2,339.3 783.2,339.3 C784.3,339.4 785.5,339.1 786.5,339.8 C787.6,340.5 788.6,342.3 789.6,343.6 C790.6,344.9 792.0,347.1 792.5,347.8" class="ink"/>
+<path d="M802.50,376.00V353.28A2.00,2.00 0 0 1 804.50,351.28H808.50A2.00,2.00 0 0 1 810.50,353.28V376.00Z" class="bar"/>
+<path d="M777.8,343.4 C778.2,343.0 779.3,341.6 780.2,341.4 C781.1,341.1 782.2,341.4 783.2,341.8 C784.2,342.2 785.2,342.7 786.3,343.5 C787.3,344.2 788.3,345.0 789.3,346.2 C790.2,347.4 791.1,349.1 791.8,350.7 C792.6,352.4 793.1,354.3 793.7,356.2 C794.3,358.1 795.1,360.0 795.4,362.0 C795.8,363.9 795.6,365.9 795.5,367.8 C795.5,369.7 795.4,371.7 795.0,373.3 C794.7,374.9 794.1,376.4 793.5,377.6 C792.8,378.7 791.9,379.4 791.1,380.1 C790.2,380.8 789.3,381.2 788.3,381.5 C787.3,381.8 786.3,382.4 785.2,382.1 C784.1,381.9 782.9,380.9 781.8,379.9 C780.7,378.9 779.7,377.5 778.7,376.0 C777.7,374.5 776.8,372.7 776.1,370.8 C775.4,368.9 774.8,366.9 774.3,364.8 C773.8,362.8 773.4,360.7 773.2,358.7 C772.9,356.6 772.9,354.5 773.0,352.6 C773.1,350.7 773.5,348.9 774.0,347.3 C774.4,345.7 774.9,344.1 775.5,342.8 C776.2,341.5 777.0,340.3 778.0,339.7 C778.9,339.1 780.1,339.2 781.2,339.3 C782.3,339.4 783.4,339.7 784.5,340.2 C785.7,340.7 786.8,341.6 787.9,342.6 C789.1,343.6 790.7,345.7 791.2,346.4" class="ink"/>
 <text x="549.5" y="391.0" class="axis">midnight</text>
 <text x="615.5" y="391.0" class="axis">6am</text>
 <text x="681.5" y="391.0" class="axis">noon</text>
 <text x="747.5" y="391.0" class="axis">6pm</text>
-<text x="573.2" y="422.0" class="hand">9 pm. sunset. latte&#x27;s worn off.</text>
-<path d="M768.5,405.0 Q780.1,400.3 785.5,389.0 M786.5,396.4 L785.5,389.0 L780.2,394.3" class="ink"/>
+<text x="676.1" y="422.0" class="hand">9 pm. prime time.</text>
+<path d="M768.5,405.0 Q780.4,400.7 785.5,389.0 M785.5,396.5 L785.5,389.0 L779.5,393.5" class="ink"/>
 <text x="28.0" y="468.0" class="h">most active repos</text>
 <text x="286.0" y="468.0" class="axis" text-anchor="end">commits</text>
 <text x="398.0" y="468.0" class="axis" text-anchor="end">lines</text>
 <text x="28.0" y="496.0" class="name">MiscGuild/discord<tspan class="faint">  ★ 16</tspan></text>
 <text x="286.0" y="496.0" class="mono-strong" text-anchor="end">1,550</text>
 <text x="398.0" y="496.0" class="mono" text-anchor="end"><tspan class="add">+28.6K</tspan><tspan class="del" dx="6">−21.5K</tspan></text>
-<text x="28.0" y="526.0" class="name">Private · Java</text>
-<text x="286.0" y="526.0" class="mono-strong" text-anchor="end">314</text>
-<text x="398.0" y="526.0" class="mono" text-anchor="end"><tspan class="add">+17.4K</tspan><tspan class="del" dx="6">−2,691</tspan></text>
-<text x="28.0" y="556.0" class="name">Private · Python</text>
-<text x="286.0" y="556.0" class="mono-strong" text-anchor="end">293</text>
-<text x="398.0" y="556.0" class="mono" text-anchor="end"><tspan class="add">+37.8K</tspan><tspan class="del" dx="6">−7,098</tspan></text>
-<text x="28.0" y="586.0" class="name">website</text>
-<text x="286.0" y="586.0" class="mono-strong" text-anchor="end">260</text>
-<text x="398.0" y="586.0" class="mono" text-anchor="end"><tspan class="add">+14.1K</tspan><tspan class="del" dx="6">−607</tspan></text>
+<text x="28.0" y="526.0" class="name">website</text>
+<text x="286.0" y="526.0" class="mono-strong" text-anchor="end">485</text>
+<text x="398.0" y="526.0" class="mono" text-anchor="end"><tspan class="add">+25.6K</tspan><tspan class="del" dx="6">−4,128</tspan></text>
+<text x="28.0" y="556.0" class="name">Private · Java</text>
+<text x="286.0" y="556.0" class="mono-strong" text-anchor="end">314</text>
+<text x="398.0" y="556.0" class="mono" text-anchor="end"><tspan class="add">+17.4K</tspan><tspan class="del" dx="6">−2,691</tspan></text>
+<text x="28.0" y="586.0" class="name">Private · Python</text>
+<text x="286.0" y="586.0" class="mono-strong" text-anchor="end">293</text>
+<text x="398.0" y="586.0" class="mono" text-anchor="end"><tspan class="add">+37.8K</tspan><tspan class="del" dx="6">−7,098</tspan></text>
 <text x="28.0" y="616.0" class="name">Private · Java</text>
 <text x="286.0" y="616.0" class="mono-strong" text-anchor="end">179</text>
 <text x="398.0" y="616.0" class="mono" text-anchor="end"><tspan class="add">+12.1K</tspan><tspan class="del" dx="6">−218</tspan></text>
 <text x="28.0" y="652.0" class="body"><tspan class="em">33</tspan> of my own<tspan class="em" dx="18">64</tspan> committed to<tspan class="em" dx="18">78</tspan> stars<tspan class="em" dx="18">35</tspan> forks<tspan class="em" dx="18">4</tspan> orgs</text>
-<g transform="rotate(-2.92 34.0 686.0)"><text x="34.0" y="686.0" class="hand">78 stars. each one framed on my wall.</text></g>
+<g transform="rotate(-2.42 34.0 686.0)"><text x="34.0" y="686.0" class="hand">the private ones are the good ones. allegedly.</text></g>
 <text x="442.0" y="468.0" class="h">languages</text>
 <clipPath id="lang-bar"><rect x="442.0" y="482" width="370.0" height="8" rx="2"/></clipPath>
 <g clip-path="url(#lang-bar)">
-<rect x="442.00" y="482" width="203.91" height="8" fill="#3572A5"/>
-<rect x="647.91" y="482" width="88.51" height="8" fill="#b07219"/>
-<rect x="738.42" y="482" width="12.79" height="8" fill="#3178c6"/>
-<rect x="753.20" y="482" width="11.53" height="8" fill="#e34c26"/>
-<rect x="766.74" y="482" width="10.82" height="8" fill="#f1e05a"/>
-<rect x="779.55" y="482" width="10.06" height="8" fill="#ff5a03"/>
-<rect x="791.61" y="482" width="20.39" height="8" fill="#c8d1da"/>
+<rect x="442.00" y="482" width="193.25" height="8" fill="#3572A5"/>
+<rect x="637.25" y="482" width="83.89" height="8" fill="#b07219"/>
+<rect x="723.13" y="482" width="20.26" height="8" fill="#3178c6"/>
+<rect x="745.39" y="482" width="19.91" height="8" fill="#ff5a03"/>
+<rect x="767.30" y="482" width="10.93" height="8" fill="#e34c26"/>
+<rect x="780.23" y="482" width="10.26" height="8" fill="#f1e05a"/>
+<rect x="792.49" y="482" width="19.51" height="8" fill="#c8d1da"/>
 </g>
 <rect x="442.0" y="509" width="8" height="8" rx="2" fill="#3572A5"/>
 <text x="460.0" y="518.0" class="name">Python</text>
 <text x="752.0" y="518.0" class="mono" text-anchor="end">100K</text>
-<text x="812.0" y="518.0" class="mono-strong" text-anchor="end">57.0%</text>
+<text x="812.0" y="518.0" class="mono-strong" text-anchor="end">54.0%</text>
 <rect x="442.0" y="535" width="8" height="8" rx="2" fill="#b07219"/>
 <text x="460.0" y="544.0" class="name">Java</text>
 <text x="752.0" y="544.0" class="mono" text-anchor="end">43.5K</text>
-<text x="812.0" y="544.0" class="mono-strong" text-anchor="end">24.7%</text>
+<text x="812.0" y="544.0" class="mono-strong" text-anchor="end">23.4%</text>
 <rect x="442.0" y="561" width="8" height="8" rx="2" fill="#3178c6"/>
 <text x="460.0" y="570.0" class="name">TypeScript</text>
-<text x="752.0" y="570.0" class="mono" text-anchor="end">6,285</text>
-<text x="812.0" y="570.0" class="mono-strong" text-anchor="end">3.6%</text>
-<rect x="442.0" y="587" width="8" height="8" rx="2" fill="#e34c26"/>
-<text x="460.0" y="596.0" class="name">HTML</text>
-<text x="752.0" y="596.0" class="mono" text-anchor="end">5,669</text>
-<text x="812.0" y="596.0" class="mono-strong" text-anchor="end">3.2%</text>
-<rect x="442.0" y="613" width="8" height="8" rx="2" fill="#f1e05a"/>
-<text x="460.0" y="622.0" class="name">JavaScript</text>
-<text x="752.0" y="622.0" class="mono" text-anchor="end">5,317</text>
-<text x="812.0" y="622.0" class="mono-strong" text-anchor="end">3.0%</text>
-<rect x="442.0" y="639" width="8" height="8" rx="2" fill="#ff5a03"/>
-<text x="460.0" y="648.0" class="name">Astro</text>
-<text x="752.0" y="648.0" class="mono" text-anchor="end">4,947</text>
-<text x="812.0" y="648.0" class="mono-strong" text-anchor="end">2.8%</text>
+<text x="752.0" y="570.0" class="mono" text-anchor="end">10.5K</text>
+<text x="812.0" y="570.0" class="mono-strong" text-anchor="end">5.7%</text>
+<rect x="442.0" y="587" width="8" height="8" rx="2" fill="#ff5a03"/>
+<text x="460.0" y="596.0" class="name">Astro</text>
+<text x="752.0" y="596.0" class="mono" text-anchor="end">10.3K</text>
+<text x="812.0" y="596.0" class="mono-strong" text-anchor="end">5.6%</text>
+<rect x="442.0" y="613" width="8" height="8" rx="2" fill="#e34c26"/>
+<text x="460.0" y="622.0" class="name">HTML</text>
+<text x="752.0" y="622.0" class="mono" text-anchor="end">5,669</text>
+<text x="812.0" y="622.0" class="mono-strong" text-anchor="end">3.1%</text>
+<rect x="442.0" y="639" width="8" height="8" rx="2" fill="#f1e05a"/>
+<text x="460.0" y="648.0" class="name">JavaScript</text>
+<text x="752.0" y="648.0" class="mono" text-anchor="end">5,322</text>
+<text x="812.0" y="648.0" class="mono-strong" text-anchor="end">2.9%</text>
 <rect x="442.0" y="665" width="8" height="8" rx="2" fill="#c8d1da"/>
 <text x="460.0" y="674.0" class="name">Other</text>
-<text x="752.0" y="674.0" class="mono" text-anchor="end">10K</text>
-<text x="812.0" y="674.0" class="mono-strong" text-anchor="end">5.7%</text>
-<path d="M28.0,716.8 C43.5,716.8 88.4,717.2 121.3,717.0 C154.1,716.8 190.7,715.8 225.1,715.5 C259.5,715.2 296.3,715.0 327.7,715.1 C359.1,715.2 380.7,715.9 413.5,716.1 C446.2,716.2 490.7,715.9 524.1,716.0 C557.4,716.1 582.2,716.6 613.5,716.5 C644.8,716.3 678.9,715.3 712.0,715.1 C745.1,714.9 795.3,715.4 812.0,715.5" class="pencil"/>
-<text x="28.0" y="740.0" class="foot">numbers straight from git history, recounted every night.</text>
-<text x="812.0" y="740.0" class="foot" text-anchor="end">updated 14 Dec 2026</text>
+<text x="752.0" y="674.0" class="mono" text-anchor="end">10.1K</text>
+<text x="812.0" y="674.0" class="mono-strong" text-anchor="end">5.4%</text>
+<path d="M28.0,715.9 C43.3,715.8 88.2,715.0 119.7,715.2 C151.3,715.3 184.3,716.7 217.4,716.9 C250.4,717.2 284.8,716.8 317.9,716.6 C351.0,716.4 381.4,715.7 415.9,715.7 C450.3,715.8 491.8,716.5 524.6,716.6 C557.4,716.7 581.1,716.6 612.5,716.4 C643.9,716.3 679.7,715.8 712.9,715.8 C746.2,715.8 795.5,716.5 812.0,716.6" class="pencil"/>
+<text x="28.0" y="740.0" class="foot">counted from every branch of every repo, not just the green squares.</text>
+<text x="812.0" y="740.0" class="foot" text-anchor="end">updated 15 Dec 2026</text>
 </svg>
