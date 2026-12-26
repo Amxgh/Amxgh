@@ -31,13 +31,13 @@
 <text x="28.0" y="46.0" class="title">Amogh<tspan class="handle" dx="10">@Amxgh</tspan></text>
 <text x="25.0" y="132.0" class="hero">4,282</text>
 <text x="28.0" y="158.0" class="lead">commits since 2021</text>
-<g transform="rotate(-5.45 201.0 100)"><text x="201.0" y="100.0" class="hand">536 of them</text><text x="209.0" y="122.0" class="hand">fix the other 3,746</text></g>
-<path d="M217.0,131.0 Q197.2,151.8 168.4,152.0 M175.4,149.2 L168.4,152.0 L175.3,155.0" class="ink"/>
+<g transform="rotate(-3.46 201.0 100)"><text x="201.0" y="100.0" class="hand">and i&#x27;d do it</text><text x="209.0" y="122.0" class="hand">all again</text></g>
+<path d="M217.0,131.0 Q197.4,152.4 168.4,152.0 M175.4,149.4 L168.4,152.0 L174.9,155.7" class="ink"/>
 <text x="28.0" y="194.0" class="body"><tspan class="mono add">+224K</tspan><tspan class="mono del" dx="8">−63.4K</tspan><tspan dx="8">lines</tspan></text>
 <text x="28.0" y="216.0" class="body"><tspan class="em">2,118</tspan> so far in 2026</text>
 <text x="28.0" y="238.0" class="body"><tspan class="em">394</tspan> days with a commit, 14 in a row at best</text>
 <text x="408.0" y="84.0" class="h">december so far</text>
-<text x="408.0" y="120.0" class="big">691<tspan class="body" dx="8">commits on 10 of 25 days</tspan></text>
+<text x="408.0" y="120.0" class="big">691<tspan class="body" dx="8">commits on 10 of 26 days</tspan></text>
 <path d="M410.00,194.00V193.00A2.00,2.00 0 0 1 412.00,191.00H417.03A2.00,2.00 0 0 1 419.03,193.00V194.00Z" class="bar"/>
 <path d="M423.03,194.00V165.75A2.00,2.00 0 0 1 425.03,163.75H430.06A2.00,2.00 0 0 1 432.06,165.75V194.00Z" class="bar"/>
 <path d="M436.06,194.00V193.00A2.00,2.00 0 0 1 438.06,191.00H443.10A2.00,2.00 0 0 1 445.10,193.00V194.00Z" class="bar"/>
@@ -64,22 +64,22 @@
 <rect x="696.7" y="192" width="9.0" height="2" class="tick"/>
 <rect x="709.7" y="192" width="9.0" height="2" class="tick"/>
 <rect x="722.8" y="192" width="9.0" height="2" class="tick"/>
-<circle cx="740.3" cy="192.5" r="1.5" class="tick"/>
+<rect x="735.8" y="192" width="9.0" height="2" class="tick"/>
 <circle cx="753.4" cy="192.5" r="1.5" class="tick"/>
 <circle cx="766.4" cy="192.5" r="1.5" class="tick"/>
 <circle cx="779.4" cy="192.5" r="1.5" class="tick"/>
 <circle cx="792.5" cy="192.5" r="1.5" class="tick"/>
 <circle cx="805.5" cy="192.5" r="1.5" class="tick"/>
-<text x="610.5" y="157.0" class="hand">the 14th. all-time record.</text>
-<path d="M606.5,151.0 Q600.4,145.9 592.5,146.0 M597.9,142.1 L592.5,146.0 L598.9,147.9" class="ink"/>
+<text x="610.5" y="157.0" class="hand">the 14th. a new record.</text>
+<path d="M606.5,151.0 Q600.6,145.2 592.5,146.0 M597.8,142.0 L592.5,146.0 L598.4,149.1" class="ink"/>
 <text x="410.0" y="210.0" class="axis">1</text>
 <text x="810.0" y="210.0" class="axis" text-anchor="end">31</text>
-<text x="727.3" y="210.0" class="axis hi" text-anchor="middle">today</text>
+<text x="740.3" y="210.0" class="axis hi" text-anchor="middle">today</text>
 <text x="408.0" y="236.0" class="body"><tspan class="mono add">+41.6K</tspan><tspan class="mono del" dx="8">−5,944</tspan><tspan dx="8">lines this month</tspan></text>
-<g transform="rotate(-0.32 412.0 264.0)"><text x="412.0" y="264.0" class="hand">all-time record.</text></g>
-<path d="M28.0,291.7 C43.7,291.7 90.7,291.8 122.1,292.0 C153.5,292.2 182.6,292.7 216.3,292.9 C250.0,293.0 289.4,293.2 324.5,293.0 C359.7,292.8 393.8,291.7 427.1,291.5 C460.3,291.3 492.8,292.1 524.1,292.1 C555.4,292.0 584.5,291.1 614.8,291.1 C645.1,291.0 673.3,291.7 706.2,291.7 C739.1,291.7 794.4,291.3 812.0,291.2" class="pencil"/>
-<text x="28.0" y="342.0" class="body"><tspan class="em">166</tspan> pull requests opened, <tspan class="em">163</tspan> merged<tspan class="hand" dx="10">3 got away</tspan></text>
-<text x="28.0" y="366.0" class="body"><tspan class="em">263</tspan> commits in a single day (14 Dec 2026)<tspan class="hand" dx="10">two red bull zeros deep.</tspan></text>
+<g transform="rotate(-2.65 412.0 264.0)"><text x="412.0" y="264.0" class="hand">personal record, and it&#x27;s only the 26th</text></g>
+<path d="M28.0,291.7 C45.0,291.7 97.3,292.0 130.1,292.1 C162.9,292.2 193.8,292.3 225.0,292.4 C256.1,292.5 283.8,292.8 317.1,292.7 C350.4,292.6 391.8,291.8 424.6,291.6 C457.3,291.5 482.3,291.6 513.7,291.6 C545.0,291.5 579.7,291.1 612.9,291.3 C646.1,291.5 679.7,292.5 712.9,292.8 C746.1,293.0 795.5,292.9 812.0,293.0" class="pencil"/>
+<text x="28.0" y="342.0" class="body"><tspan class="em">166</tspan> pull requests opened, <tspan class="em">163</tspan> merged<tspan class="hand" dx="10">3 still out there somewhere</tspan></text>
+<text x="28.0" y="366.0" class="body"><tspan class="em">263</tspan> commits in a single day (14 Dec 2026)<tspan class="hand" dx="10">don&#x27;t ask.</tspan></text>
 <text x="548.0" y="328.0" class="h">when I commit</text>
 <path d="M549.50,376.00V361.00A2.00,2.00 0 0 1 551.50,359.00H555.50A2.00,2.00 0 0 1 557.50,361.00V376.00Z" class="bar"/>
 <path d="M560.50,376.00V355.13A2.00,2.00 0 0 1 562.50,353.13H566.50A2.00,2.00 0 0 1 568.50,355.13V376.00Z" class="bar"/>
@@ -105,13 +105,13 @@
 <path d="M780.50,376.00V348.00A2.00,2.00 0 0 1 782.50,346.00H786.50A2.00,2.00 0 0 1 788.50,348.00V376.00Z" class="bar-hi"/>
 <path d="M791.50,376.00V356.70A2.00,2.00 0 0 1 793.50,354.70H797.50A2.00,2.00 0 0 1 799.50,356.70V376.00Z" class="bar"/>
 <path d="M802.50,376.00V353.28A2.00,2.00 0 0 1 804.50,351.28H808.50A2.00,2.00 0 0 1 810.50,353.28V376.00Z" class="bar"/>
-<path d="M782.0,341.6 C782.5,341.4 783.8,340.5 784.6,340.6 C785.5,340.7 786.4,341.7 787.3,342.4 C788.2,343.1 789.1,343.6 789.9,344.7 C790.7,345.8 791.3,347.5 791.9,348.9 C792.5,350.3 793.2,351.8 793.7,353.4 C794.2,355.0 794.7,356.9 794.9,358.6 C795.1,360.4 794.9,362.4 794.8,364.1 C794.7,365.9 794.6,367.6 794.3,369.2 C794.0,370.9 793.7,372.5 793.2,373.9 C792.8,375.4 792.2,376.7 791.6,377.9 C791.0,379.1 790.3,380.5 789.5,381.2 C788.7,381.8 787.6,381.4 786.7,381.6 C785.8,381.8 784.8,382.5 783.9,382.3 C783.0,382.0 782.0,381.0 781.1,380.1 C780.2,379.3 779.4,378.4 778.5,377.3 C777.7,376.2 776.7,375.0 776.1,373.5 C775.5,371.9 775.2,369.8 774.9,368.0 C774.5,366.2 774.0,364.4 773.7,362.5 C773.5,360.6 773.3,358.6 773.3,356.7 C773.3,354.8 773.3,352.7 773.7,350.9 C774.0,349.2 774.7,347.8 775.3,346.4 C775.9,345.0 776.6,343.7 777.3,342.6 C778.0,341.4 778.8,339.9 779.6,339.3 C780.5,338.7 781.6,339.1 782.6,339.1 C783.6,339.0 784.6,338.8 785.6,339.0 C786.6,339.2 788.1,340.2 788.6,340.5" class="ink"/>
+<path d="M784.4,342.0 C784.9,341.8 786.3,340.9 787.1,341.0 C788.0,341.1 788.8,341.9 789.6,342.5 C790.4,343.0 791.4,343.2 792.0,344.2 C792.7,345.1 793.2,346.6 793.6,348.0 C794.0,349.5 794.3,351.0 794.6,352.6 C794.8,354.2 795.2,355.9 795.2,357.7 C795.2,359.5 795.0,361.4 794.7,363.2 C794.4,365.0 794.0,366.8 793.5,368.5 C793.0,370.2 792.4,371.9 791.7,373.4 C791.1,374.9 790.3,376.5 789.5,377.7 C788.7,378.9 787.8,380.2 786.8,380.8 C785.9,381.5 784.9,381.3 783.9,381.5 C783.0,381.6 782.0,381.8 781.1,381.6 C780.2,381.3 779.3,380.9 778.5,380.2 C777.7,379.6 777.0,378.6 776.3,377.5 C775.7,376.3 775.1,375.0 774.7,373.5 C774.2,372.0 773.7,370.5 773.5,368.7 C773.3,367.0 773.5,364.9 773.5,363.0 C773.6,361.2 773.8,359.2 774.1,357.3 C774.3,355.4 774.6,353.3 775.1,351.5 C775.6,349.6 776.4,347.9 777.2,346.4 C778.0,344.9 778.9,343.4 779.8,342.3 C780.7,341.2 781.8,340.5 782.8,339.9 C783.8,339.3 784.8,338.9 785.9,338.6 C786.9,338.4 788.0,338.1 789.0,338.5 C789.9,338.9 791.0,340.7 791.5,341.2" class="ink"/>
 <text x="549.5" y="391.0" class="axis">midnight</text>
 <text x="615.5" y="391.0" class="axis">6am</text>
 <text x="681.5" y="391.0" class="axis">noon</text>
 <text x="747.5" y="391.0" class="axis">6pm</text>
-<text x="573.2" y="422.0" class="hand">9 pm. sunset. latte&#x27;s worn off.</text>
-<path d="M768.5,405.0 Q781.2,401.4 785.5,389.0 M787.6,396.2 L785.5,389.0 L779.7,393.8" class="ink"/>
+<text x="676.1" y="422.0" class="hand">9 pm. prime time.</text>
+<path d="M768.5,405.0 Q780.2,400.3 785.5,389.0 M785.3,396.5 L785.5,389.0 L779.2,393.1" class="ink"/>
 <text x="28.0" y="468.0" class="h">most active repos</text>
 <text x="286.0" y="468.0" class="axis" text-anchor="end">commits</text>
 <text x="398.0" y="468.0" class="axis" text-anchor="end">lines</text>
@@ -131,7 +131,7 @@
 <text x="286.0" y="616.0" class="mono-strong" text-anchor="end">179</text>
 <text x="398.0" y="616.0" class="mono" text-anchor="end"><tspan class="add">+12.1K</tspan><tspan class="del" dx="6">−218</tspan></text>
 <text x="28.0" y="652.0" class="body"><tspan class="em">33</tspan> of my own<tspan class="em" dx="18">64</tspan> committed to<tspan class="em" dx="18">78</tspan> stars<tspan class="em" dx="18">35</tspan> forks<tspan class="em" dx="18">4</tspan> orgs</text>
-<g transform="rotate(-1.26 34.0 686.0)"><text x="34.0" y="686.0" class="hand">4 orgs trust me with write access. bold.</text></g>
+<g transform="rotate(-2.38 34.0 686.0)"><text x="34.0" y="686.0" class="hand">36% of my commits live in one repo.</text></g>
 <text x="442.0" y="468.0" class="h">languages</text>
 <clipPath id="lang-bar"><rect x="442.0" y="482" width="370.0" height="8" rx="2"/></clipPath>
 <g clip-path="url(#lang-bar)">
@@ -171,7 +171,7 @@
 <text x="460.0" y="674.0" class="name">Other</text>
 <text x="752.0" y="674.0" class="mono" text-anchor="end">10.1K</text>
 <text x="812.0" y="674.0" class="mono-strong" text-anchor="end">5.4%</text>
-<path d="M28.0,716.6 C45.3,716.5 98.5,716.2 131.7,716.0 C164.8,715.9 194.5,715.6 226.9,715.6 C259.2,715.7 293.8,716.3 325.6,716.3 C357.3,716.2 386.2,715.4 417.3,715.3 C448.5,715.2 480.1,715.7 512.6,715.7 C545.0,715.7 579.1,715.5 611.9,715.4 C644.8,715.3 676.3,715.0 709.7,715.1 C743.0,715.2 794.9,715.8 812.0,716.0" class="pencil"/>
-<text x="28.0" y="740.0" class="foot">numbers straight from git history, recounted every night.</text>
-<text x="812.0" y="740.0" class="foot" text-anchor="end">updated 25 Dec 2026</text>
+<path d="M28.0,715.7 C44.2,715.8 93.3,716.2 125.4,716.3 C157.4,716.4 187.1,716.3 220.4,716.3 C253.6,716.2 292.3,715.9 324.9,715.9 C357.6,715.9 383.1,716.1 416.2,716.2 C449.3,716.3 490.1,716.2 523.3,716.3 C556.6,716.4 584.4,717.0 615.7,716.9 C646.9,716.8 678.1,716.1 710.8,715.8 C743.5,715.5 795.1,715.2 812.0,715.1" class="pencil"/>
+<text x="28.0" y="740.0" class="foot">counted from every branch of every repo, not just the green squares.</text>
+<text x="812.0" y="740.0" class="foot" text-anchor="end">updated 26 Dec 2026</text>
 </svg>
